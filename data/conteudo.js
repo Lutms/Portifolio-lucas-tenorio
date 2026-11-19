@@ -1,7 +1,7 @@
 /* Todo o texto do site fica aqui; as páginas só montam o layout. */
 export const PESSOA = {
   nome: "Lucas Tenorio Moreira Silva",
-  funcao: "Desenvolvedor full stack júnior",
+  funcao: "Desenvolvedor full stack",
   local: "Recife, PE",
   email: "lucas.tmsilva@ufpe.br",
   github: "Lutms",
@@ -36,25 +36,35 @@ export const PROJETOS = [
 ];
 
 export const PROFISSIONAL = [
-  { periodo: "Desde mar. 2026", cargo: "Professor de programação, jogos e robótica", onde: "CNA Idiomas, Piedade (PE)",
-    texto: "Aulas de programação e lógica para alunos Kids, Teens e Young, com Python, JavaScript e Roblox Studio, em projetos práticos e com gamificação." },
-  { periodo: "Desde out. 2025", cargo: "Technology Resident, Educational Solutions & UX", onde: "Porto Digital",
-    texto: "Pesquisa com usuários (campo e formulários), discovery, ideação, protótipos no Figma e pitches para banca avaliadora." },
-  { periodo: "2017 a 2018", cargo: "Monitor e assistente de robótica e TI", onde: "EREM Santos Dumont",
-    texto: "Aulas de robótica e programação com LEGO NXT e manutenção de computadores: instalação, formatação e suporte de hardware e software." },
+  {
+    periodo: "Desde mar. 2026", cargo: "Professor de programação, jogos e robótica", onde: "CNA Idiomas, Piedade (PE)",
+    texto: "Aulas de programação e lógica para alunos Kids, Teens e Young, com Python, JavaScript e Roblox Studio, em projetos práticos e com gamificação."
+  },
+  {
+    periodo: "Desde out. 2025", cargo: "Technology Resident, Educational Solutions & UX", onde: "Porto Digital",
+    texto: "Pesquisa com usuários (campo e formulários), discovery, ideação, protótipos no Figma e pitches para banca avaliadora."
+  },
+  {
+    periodo: "2017 a 2018", cargo: "Monitor e assistente de robótica e TI", onde: "EREM Santos Dumont",
+    texto: "Aulas de robótica e programação com LEGO NXT e manutenção de computadores: instalação, formatação e suporte de hardware e software."
+  },
 ];
 
 export const ACADEMICA = [
   { periodo: "Em andamento", cargo: "Sistemas para Internet", onde: "Universidade Católica de Pernambuco (UNICAP)", texto: "" },
-  { periodo: "Em andamento", cargo: "Engenharia Mecânica", onde: "Universidade Federal de Pernambuco (UFPE)", texto: "" },
-  { periodo: "2019", cargo: "Chassi e estruturas, Capibarib-E Racing", onde: "UFPE, Fórmula SAE",
-    texto: "Modelagem de componentes em CAD (SolidWorks) para um protótipo automotivo elétrico, com documentação técnica." },
+  { periodo: "Pausa", cargo: "Engenharia Mecânica", onde: "Universidade Federal de Pernambuco (UFPE)", texto: "" },
+  { periodo: "Em andamento", cargo: "Engenharia Eletrônica", onde: "Universidade Federal de Pernambuco (UFPE)", texto: "" },
+  {
+    periodo: "2019", cargo: "Chassi e estruturas, Capibarib-E Racing", onde: "UFPE, Fórmula SAE",
+    texto: "Modelagem de componentes em CAD (SolidWorks) para um protótipo automotivo elétrico, com documentação técnica."
+  },
 ];
 
 export const CURSOS = [
-  "Programação Avançada (UFPE)",
+  "Programação Avançada C++(poo) (UFPE)",
   "Forense e Antiforense Digital (UFPE)",
   "Imersão Front-End (Alura)",
   "Imersão Dev (Alura)",
+  "Python (Rocketseat)",
 ];
 
